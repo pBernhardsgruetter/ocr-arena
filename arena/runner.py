@@ -10,6 +10,7 @@ from pathlib import Path
 
 from . import config
 from .engines.registry import build
+from .util import read_json
 
 ROOT = config.ROOT
 CORPUS = ROOT / "corpus"
@@ -19,7 +20,7 @@ OUT = ROOT / "results" / "outputs"
 def docs(corpus: Path = CORPUS, profiles=None) -> list[dict]:
     ds = []
     for t in sorted(corpus.glob("*.truth.json")):
-        m = json.loads(t.read_text())
+        m = read_json(t)
         if profiles and m["profile"] not in profiles:
             continue
         ds.append({"id": m["id"], "profile": m["profile"], "lang": m["lang"], "n_pages": m["n_pages"],
@@ -72,7 +73,7 @@ def _run_cell(engine: str, doc: dict, out: Path, timeout: float) -> dict:
             time.sleep(0.2)
     wall = time.perf_counter() - t0
     if status == "ok" and tmp.exists():
-        rec = json.loads(tmp.read_text())
+        rec = json.loads(tmp.read_text(encoding="utf-8"))
     elif status == "timeout":
         rec = {"status": "timeout", "pages": [], "error": f"killed after {timeout:.0f}s", "seconds": wall}
     else:
@@ -80,7 +81,7 @@ def _run_cell(engine: str, doc: dict, out: Path, timeout: float) -> dict:
         rec = {"status": "error", "pages": [], "error": f"worker crashed: {err}", "seconds": wall}
     tmp.unlink(missing_ok=True)
     rec.update(wall_s=wall, rss_mb=rss, n_pages=doc["n_pages"], finished=time.strftime("%Y-%m-%d %H:%M:%S"))
-    out.write_text(json.dumps(rec, ensure_ascii=False))
+    out.write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
     return rec
 
 
@@ -97,7 +98,7 @@ def run(engines: list[str] | None, profiles=None, force=False, retry_failed=Fals
         for d in todo:
             out = OUT / n / f"{d['id']}.json"
             if out.exists() and not force:
-                prev = json.loads(out.read_text())
+                prev = read_json(out)
                 if prev.get("status") == "ok" or not retry_failed:
                     log(f"[have] {n:22s} {d['id']}")
                     continue

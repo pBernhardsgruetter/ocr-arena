@@ -6,11 +6,12 @@ import re
 from pathlib import Path
 
 from .base import Engine, EngineResult
+from ..util import read_json
 from ..docgen.content import sentence, DE_NOUNS
 
 
 def _truth(pdf_path):
-    return json.loads(Path(pdf_path).with_suffix(".truth.json").read_text())
+    return read_json(Path(pdf_path).with_suffix(".truth.json"))
 
 
 def _md(page):

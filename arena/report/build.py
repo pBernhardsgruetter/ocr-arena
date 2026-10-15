@@ -9,6 +9,7 @@ from rapidfuzz.distance import Levenshtein
 from .. import config, runner, score
 from ..engines.registry import build
 from ..metrics.text import tokens
+from ..util import read_json
 
 HERE = Path(__file__).parent
 REPORT = runner.ROOT / "results" / "report"
@@ -70,7 +71,7 @@ def build_report(out_dir: Path = REPORT) -> Path:
     cfg = config.load()
     reg = build(cfg)
     all_docs = {d["id"]: d for d in runner.docs()}
-    truths = {i: json.loads(Path(d["pdf"]).with_suffix(".truth.json").read_text()) for i, d in all_docs.items()}
+    truths = {i: read_json(Path(d["pdf"]).with_suffix(".truth.json")) for i, d in all_docs.items()}
     scores = score.score_all()
     summary = {e: _aggregate(pd, all_docs) for e, pd in scores.items()}
 
@@ -85,7 +86,7 @@ def build_report(out_dir: Path = REPORT) -> Path:
             for pg in sorted({0, worst}):
                 if s["page_cer"][pg] == 0 and pg != 0:
                     continue
-                rec = json.loads((runner.OUT / e / f"{did}.json").read_text())
+                rec = read_json(runner.OUT / e / f"{did}.json")
                 hyp = rec["pages"][pg] if pg < len(rec["pages"]) else ""
                 key = f"{did}#{pg}"
                 if key not in thumbs:
@@ -102,8 +103,8 @@ def build_report(out_dir: Path = REPORT) -> Path:
             "docs": [{k: d[k] for k in ("id", "profile", "lang", "n_pages")} for d in all_docs.values()],
             "summary": summary, "perdoc": scores, "diffs": diffs, "thumbs": thumbs}
     out_dir.mkdir(parents=True, exist_ok=True)
-    html = (HERE / "template.html").read_text().replace("/*__DATA__*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
+    html = (HERE / "template.html").read_text(encoding="utf-8").replace("/*__DATA__*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
     out = out_dir / "index.html"
-    out.write_text(html)
-    (out_dir / "data.json").write_text(json.dumps({k: v for k, v in data.items() if k != "thumbs"}, ensure_ascii=False))
+    out.write_text(html, encoding="utf-8")
+    (out_dir / "data.json").write_text(json.dumps({k: v for k, v in data.items() if k != "thumbs"}, ensure_ascii=False), encoding="utf-8")
     return out

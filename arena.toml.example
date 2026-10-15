@@ -51,3 +51,17 @@ concurrency = 4
 # model = "Unlimited-OCR-2"
 # repo_dir = "../Unlimited-OCR"   # clone of https://github.com/baidu/Unlimited-OCR (post-processor)
 # --- or in-process: backend = "transformers", model = "baidu/Unlimited-OCR-2" (allow_cpu = true to force CPU)
+
+# --- PaddleOCR-VL-1.6 (1B, Apache-2.0) served with vLLM; full-page 'OCR:' prompt (no layout stage) ---
+#   docker run -d --name paddleocrvl --gpus all --ipc=host -p 8000:8000 -v hf-cache:/root/.cache/huggingface \
+#     vllm/vllm-openai:v0.11.0 --model PaddlePaddle/PaddleOCR-VL-1.6 --trust-remote-code \
+#     --max-model-len 4096 --limit-mm-per-prompt '{"image":1}' --served-model-name PaddleOCR-VL-1.6
+# [engines.paddleocr_vl_16]
+# type = "openai_vlm"
+# label = "PaddleOCR-VL-1.6 (full-page, vLLM)"
+# base_url = "http://localhost:8080/v1"
+# model = "PaddleOCR-VL-1.6"
+# prompt = "OCR:"
+# max_tokens = 3000
+# concurrency = 2
+# notes = "1B VLM, Apache-2.0. Official pipeline runs layout detection first; this sends whole pages with the OCR: prompt, so treat as a lower bound."

@@ -43,9 +43,15 @@ class OpenAICompatVLM(Engine):
 
     def _page(self, png: bytes):
         b64 = base64.b64encode(png).decode()
-        r = httpx.post(self.cfg["base_url"].rstrip("/") + "/chat/completions", json=self._payload(b64),
-                       headers=self._headers(), timeout=self.cfg.get("request_timeout_s", 300))
-        r.raise_for_status()
+        for attempt in range(3):  # local servers occasionally drop a connection under load
+            try:
+                r = httpx.post(self.cfg["base_url"].rstrip("/") + "/chat/completions", json=self._payload(b64),
+                               headers=self._headers(), timeout=self.cfg.get("request_timeout_s", 300))
+                r.raise_for_status()
+                break
+            except (httpx.TransportError, httpx.HTTPStatusError):
+                if attempt == 2:
+                    raise
         j = r.json()
         return j["choices"][0]["message"]["content"] or "", j.get("usage", {})
 

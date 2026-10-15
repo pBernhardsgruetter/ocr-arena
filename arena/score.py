@@ -6,6 +6,7 @@ from rapidfuzz.distance import Levenshtein
 from .metrics import accuracy, hallucination, structure
 from .metrics.text import clean, tokens
 from . import runner
+from .util import read_json
 
 SUM_KEYS = ["ref_chars", "char_dist", "ref_toks", "tok_dist"]
 
@@ -59,11 +60,11 @@ def score_doc(truth: dict, rec: dict) -> dict:
 
 
 def score_all(out_dir: Path = runner.OUT, corpus: Path = runner.CORPUS) -> dict:
-    truths = {m["id"]: json.loads((corpus / f"{m['id']}.truth.json").read_text()) for m in runner.docs(corpus)}
+    truths = {m["id"]: read_json(corpus / f"{m['id']}.truth.json") for m in runner.docs(corpus)}
     res = {}
     for ed in sorted(p for p in out_dir.glob("*") if p.is_dir()):
         for did, truth in truths.items():
             f = ed / f"{did}.json"
             if f.exists():
-                res.setdefault(ed.name, {})[did] = score_doc(truth, json.loads(f.read_text()))
+                res.setdefault(ed.name, {})[did] = score_doc(truth, read_json(f))
     return res

@@ -17,7 +17,8 @@ def main(engine_name, pdf, out, n_pages):
     except Exception as e:  # noqa: BLE001
         rec = {"status": "error", "error": f"{type(e).__name__}: {e}", "trace": traceback.format_exc()[-1500:], "pages": []}
     rec["seconds"] = time.perf_counter() - t0
-    json.dump(rec, open(out, "w"), ensure_ascii=False)
+    with open(out, "w", encoding="utf-8") as f:
+        json.dump(rec, f, ensure_ascii=False)
 
 
 if __name__ == "__main__":
