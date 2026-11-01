@@ -41,3 +41,13 @@ concurrency = 4
 # --- EasyOCR / PaddleOCR behind liteparse (start the servers from liteparse/ocr/) ---
 # [engines.liteparse_easyocr]
 # url = "http://localhost:8828/ocr"
+
+# --- Baidu Unlimited-OCR 2 (MIT; needs a CUDA GPU). backend = "sglang" | "transformers" ---
+#   SGLang server: see Unlimited-OCR/README.md (custom wheel, --chat-template unlimited-ocr, ...)
+# [engines.unlimited_ocr]
+# type = "unlimited_ocr"
+# backend = "sglang"
+# base_url = "http://GPU-HOST:10000/v1"
+# model = "Unlimited-OCR-2"
+# repo_dir = "../Unlimited-OCR"   # clone of https://github.com/baidu/Unlimited-OCR (post-processor)
+# --- or in-process: backend = "transformers", model = "baidu/Unlimited-OCR-2" (allow_cpu = true to force CPU)
