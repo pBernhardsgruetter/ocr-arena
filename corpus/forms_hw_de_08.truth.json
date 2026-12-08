@@ -1,0 +1,327 @@
+{
+ "id": "forms_hw_de_08",
+ "profile": "forms_hw",
+ "lang": "de",
+ "n_pages": 2,
+ "dpi": 200,
+ "degradation": "scan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Küng Bau GmbH\nGartenweg 87, 8272 Luzern\nTel. 038 402 34 56\nSchadenmeldung\nName:\nLukas Küng\nAdresse:\nBahnhofstrasse 64, 7438 Chur\nSchadendatum:\n09.12.2026\nArt des Schadens:\nWasser\nFeuer\nGlasbruch\nDiebstahl\nElementar\nSchilderung des Hergangs\nZweierpärchen ein Treatment zu.\nExterne & interne Operation\neinem gemeinsamen Haushalt.\nStudenten schätzen die Vielfalt an Kursen.\nGeschätzter Schaden in CHF:\n42'274.14\nUnterschrift:\nEINGEGANGEN 04.02.2024",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Küng Bau GmbH"
+    },
+    {
+     "kind": "printed",
+     "text": "Gartenweg 87, 8272 Luzern"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 038 402 34 56"
+    },
+    {
+     "kind": "printed",
+     "text": "Schadenmeldung"
+    },
+    {
+     "kind": "printed",
+     "text": "Name:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Lukas Küng",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Adresse:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Bahnhofstrasse 64, 7438 Chur",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Schadendatum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "09.12.2026",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Art des Schadens:"
+    },
+    {
+     "kind": "printed",
+     "text": "Wasser"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Wasser",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Feuer"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Feuer",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Glasbruch"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Glasbruch",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Diebstahl"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Diebstahl",
+     "checked": true
+    },
+    {
+     "kind": "printed",
+     "text": "Elementar"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Elementar",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Schilderung des Hergangs"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Zweierpärchen ein Treatment zu.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Externe & interne Operation",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "einem gemeinsamen Haushalt.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Studenten schätzen die Vielfalt an Kursen.",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Geschätzter Schaden in CHF:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "42'274.14",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Unterschrift:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    },
+    {
+     "kind": "printed",
+     "text": "EINGEGANGEN 04.02.2024",
+     "stamp": true
+    }
+   ],
+   "blank": false,
+   "template": "schaden"
+  },
+  {
+   "page": 2,
+   "text": "Bühler Haustechnik AG\nGartenweg 66, 6627 Basel\nTel. 036 984 82 40\nUnternehmerformular\n(bitte vollständig ausfüllen)\nAlleinunternehmung\nArbeitsgemeinschaft (ARGE)\nAngabe Eintrag\nFirmenname: Metallbau Zürcher AG\nGeschäftsdomizil: 8166 Bern\nTelefon: +41 52 624 27 92\nSachbearbeiter: Mara Fröhlich\nGründungsjahr: 2018\nBelegschaft: 13 Personen\ndavon Lehrlinge: 4\nReferenzobjekte (Objekt, Bauherr, Jahr)\n1. Identifizierung von Klassen:\nDie Sterne funkeln am Himmel.\n- Ort, Zeit, Tester\nOrt, Datum:\nDüsseldorf, 14.12.2026",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Bühler Haustechnik AG"
+    },
+    {
+     "kind": "printed",
+     "text": "Gartenweg 66, 6627 Basel"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 036 984 82 40"
+    },
+    {
+     "kind": "printed",
+     "text": "Unternehmerformular"
+    },
+    {
+     "kind": "printed",
+     "text": "(bitte vollständig ausfüllen)"
+    },
+    {
+     "kind": "printed",
+     "text": "Alleinunternehmung"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Alleinunternehmung",
+     "checked": true
+    },
+    {
+     "kind": "printed",
+     "text": "Arbeitsgemeinschaft (ARGE)"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Arbeitsgemeinschaft (ARGE)",
+     "checked": false
+    },
+    {
+     "kind": "handwritten",
+     "text": "Metallbau Zürcher AG",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "8166 Bern",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "+41 52 624 27 92",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Mara Fröhlich",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "2018",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "13 Personen",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "4",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Angabe",
+       "Eintrag"
+      ],
+      [
+       "Firmenname:",
+       "Metallbau Zürcher AG"
+      ],
+      [
+       "Geschäftsdomizil:",
+       "8166 Bern"
+      ],
+      [
+       "Telefon:",
+       "+41 52 624 27 92"
+      ],
+      [
+       "Sachbearbeiter:",
+       "Mara Fröhlich"
+      ],
+      [
+       "Gründungsjahr:",
+       "2018"
+      ],
+      [
+       "Belegschaft:",
+       "13 Personen"
+      ],
+      [
+       "davon Lehrlinge:",
+       "4"
+      ]
+     ],
+     "text": "Angabe Eintrag\nFirmenname: Metallbau Zürcher AG\nGeschäftsdomizil: 8166 Bern\nTelefon: +41 52 624 27 92\nSachbearbeiter: Mara Fröhlich\nGründungsjahr: 2018\nBelegschaft: 13 Personen\ndavon Lehrlinge: 4"
+    },
+    {
+     "kind": "printed",
+     "text": "Referenzobjekte (Objekt, Bauherr, Jahr)"
+    },
+    {
+     "kind": "handwritten",
+     "text": "1. Identifizierung von Klassen:",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Die Sterne funkeln am Himmel.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Ort, Zeit, Tester",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Ort, Datum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Düsseldorf, 14.12.2026",
+     "source": "font"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    }
+   ],
+   "blank": false,
+   "template": "unternehmer"
+  }
+ ],
+ "fonts": {
+  "printed": "arial.ttf",
+  "handwriting": "Inkfree.ttf"
+ },
+ "handwriting_source": "fhswf/german_handwriting (AFL-3.0) for source=real regions",
+ "synthetic": true
+}

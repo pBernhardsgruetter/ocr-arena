@@ -1,0 +1,293 @@
+{
+ "id": "forms_hw_de_04",
+ "profile": "forms_hw",
+ "lang": "de",
+ "n_pages": 2,
+ "dpi": 200,
+ "degradation": "scan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Gräub Elektro AG\nHauptstrasse 69, 6898 Bern\nTel. 043 641 13 98\nRechnung RE-2024-387752\nAnna Weber, Mühlegasse 29, 8936 Basel\nPos Bezeichnung Menge Betrag\n1 Transport 21 95'925.29\n2 Lizenz 86 43'885.75\n3 Lizenz 40 1'255.59\n4 Transport 61 17'450.11\n5 Transport 46 28'261.40\n6 Lizenz 21 19'420.56\nZahlbar innert 30 Tagen auf CH78 5022 2047 2824 2419 581\nTags können Attribute besitzen.\nDie Angestellten streiken heute.\nVisum:\nTK\nBEZAHLT 16.03.2025",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Gräub Elektro AG"
+    },
+    {
+     "kind": "printed",
+     "text": "Hauptstrasse 69, 6898 Bern"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 043 641 13 98"
+    },
+    {
+     "kind": "printed",
+     "text": "Rechnung RE-2024-387752"
+    },
+    {
+     "kind": "printed",
+     "text": "Anna Weber, Mühlegasse 29, 8936 Basel"
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Pos",
+       "Bezeichnung",
+       "Menge",
+       "Betrag"
+      ],
+      [
+       "1",
+       "Transport",
+       "21",
+       "95'925.29"
+      ],
+      [
+       "2",
+       "Lizenz",
+       "86",
+       "43'885.75"
+      ],
+      [
+       "3",
+       "Lizenz",
+       "40",
+       "1'255.59"
+      ],
+      [
+       "4",
+       "Transport",
+       "61",
+       "17'450.11"
+      ],
+      [
+       "5",
+       "Transport",
+       "46",
+       "28'261.40"
+      ],
+      [
+       "6",
+       "Lizenz",
+       "21",
+       "19'420.56"
+      ]
+     ],
+     "text": "Pos Bezeichnung Menge Betrag\n1 Transport 21 95'925.29\n2 Lizenz 86 43'885.75\n3 Lizenz 40 1'255.59\n4 Transport 61 17'450.11\n5 Transport 46 28'261.40\n6 Lizenz 21 19'420.56"
+    },
+    {
+     "kind": "printed",
+     "text": "Zahlbar innert 30 Tagen auf CH78 5022 2047 2824 2419 581"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Tags können Attribute besitzen.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Die Angestellten streiken heute.",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Visum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "TK",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "BEZAHLT 16.03.2025",
+     "stamp": true
+    }
+   ],
+   "blank": false,
+   "template": "rechnung"
+  },
+  {
+   "page": 2,
+   "text": "Hässig Sanitär AG\nBahnhofstrasse 51, 7470 St. Gallen\nTel. 050 815 79 45\nProtokoll Baustellenbegehung\nProjekt: Sanierung Kirchgasse 2, St. Gallen\nDatum: 11.05.2025   Teilnehmer: Sabine Schärer, Mara Bühler, Jürgen Meier\nTraktandum 1: Sicherheit\nBestellung / Abberufung von GF\nProblem Mehrfachvererbung\n- Umgebungsvoraussetzungen\nTraktandum 2: Termine\n- Ausschnitte von Szenarios darstellen\nBsp.: date default current_date\nAbzugrenznde Begriffe\nPendenzen\nWer Was Bis\nSchärer minus systematische Ausfälle. 03.02.2024\nBühler Anforderungsaufnahme 20.09.2025\nFröhlich Softwaretest garantiert Qualität. 19.04.2024\nNächste Begehung / Notizen\nWearable Devices überwachen Gesundheitsdaten.\n- wird durch Klassen realisiert bzw. implementiert\n-> erspart wiederholte Beschreibung von Use Cases",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Hässig Sanitär AG"
+    },
+    {
+     "kind": "printed",
+     "text": "Bahnhofstrasse 51, 7470 St. Gallen"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 050 815 79 45"
+    },
+    {
+     "kind": "printed",
+     "text": "Protokoll Baustellenbegehung"
+    },
+    {
+     "kind": "printed",
+     "text": "Projekt: Sanierung Kirchgasse 2, St. Gallen"
+    },
+    {
+     "kind": "printed",
+     "text": "Datum: 11.05.2025   Teilnehmer: Sabine Schärer, Mara Bühler, Jürgen Meier"
+    },
+    {
+     "kind": "printed",
+     "text": "Traktandum 1: Sicherheit"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Bestellung / Abberufung von GF",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Problem Mehrfachvererbung",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Umgebungsvoraussetzungen",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Traktandum 2: Termine"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Ausschnitte von Szenarios darstellen",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Bsp.: date default current_date",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Abzugrenznde Begriffe",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Pendenzen"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Schärer",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "minus systematische Ausfälle.",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "03.02.2024",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Bühler",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Anforderungsaufnahme",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "20.09.2025",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Fröhlich",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Softwaretest garantiert Qualität.",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "19.04.2024",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Wer",
+       "Was",
+       "Bis"
+      ],
+      [
+       "Schärer",
+       "minus systematische Ausfälle.",
+       "03.02.2024"
+      ],
+      [
+       "Bühler",
+       "Anforderungsaufnahme",
+       "20.09.2025"
+      ],
+      [
+       "Fröhlich",
+       "Softwaretest garantiert Qualität.",
+       "19.04.2024"
+      ]
+     ],
+     "text": "Wer Was Bis\nSchärer minus systematische Ausfälle. 03.02.2024\nBühler Anforderungsaufnahme 20.09.2025\nFröhlich Softwaretest garantiert Qualität. 19.04.2024"
+    },
+    {
+     "kind": "printed",
+     "text": "Nächste Begehung / Notizen"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Wearable Devices überwachen Gesundheitsdaten.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- wird durch Klassen realisiert bzw. implementiert",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "-> erspart wiederholte Beschreibung von Use Cases",
+     "source": "real"
+    }
+   ],
+   "blank": false,
+   "template": "protokoll"
+  }
+ ],
+ "fonts": {
+  "printed": "arial.ttf",
+  "handwriting": "Inkfree.ttf"
+ },
+ "handwriting_source": "fhswf/german_handwriting (AFL-3.0) for source=real regions",
+ "synthetic": true
+}

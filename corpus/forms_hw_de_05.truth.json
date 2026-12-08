@@ -1,0 +1,327 @@
+{
+ "id": "forms_hw_de_05",
+ "profile": "forms_hw",
+ "lang": "de",
+ "n_pages": 2,
+ "dpi": 200,
+ "degradation": "scan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Bühler Haustechnik AG\nBahnhofstrasse 28, 6095 Zürich\nTel. 040 529 12 46\nUnternehmerformular\n(bitte vollständig ausfüllen)\nAlleinunternehmung\nArbeitsgemeinschaft (ARGE)\nAngabe Eintrag\nFirmenname: Sonnenschutz Gräub AG\nGeschäftsdomizil: 5496 München\nTelefon: +41 43 827 20 82\nSachbearbeiter: Sabine Fröhlich\nGründungsjahr: 1958\nBelegschaft: 25 Personen\ndavon Lehrlinge: 1\nReferenzobjekte (Objekt, Bauherr, Jahr)\n- nach Tests der Klassen -> Integration\n-> Was ist das Ziel jeder Aufgabe?\nVerteilung der Software des Systems auf die Hardware\nOrt, Datum:\nMünchen, 27.01.2025",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Bühler Haustechnik AG"
+    },
+    {
+     "kind": "printed",
+     "text": "Bahnhofstrasse 28, 6095 Zürich"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 040 529 12 46"
+    },
+    {
+     "kind": "printed",
+     "text": "Unternehmerformular"
+    },
+    {
+     "kind": "printed",
+     "text": "(bitte vollständig ausfüllen)"
+    },
+    {
+     "kind": "printed",
+     "text": "Alleinunternehmung"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Alleinunternehmung",
+     "checked": true
+    },
+    {
+     "kind": "printed",
+     "text": "Arbeitsgemeinschaft (ARGE)"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Arbeitsgemeinschaft (ARGE)",
+     "checked": false
+    },
+    {
+     "kind": "handwritten",
+     "text": "Sonnenschutz Gräub AG",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "5496 München",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "+41 43 827 20 82",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Sabine Fröhlich",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "1958",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "25 Personen",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "1",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Angabe",
+       "Eintrag"
+      ],
+      [
+       "Firmenname:",
+       "Sonnenschutz Gräub AG"
+      ],
+      [
+       "Geschäftsdomizil:",
+       "5496 München"
+      ],
+      [
+       "Telefon:",
+       "+41 43 827 20 82"
+      ],
+      [
+       "Sachbearbeiter:",
+       "Sabine Fröhlich"
+      ],
+      [
+       "Gründungsjahr:",
+       "1958"
+      ],
+      [
+       "Belegschaft:",
+       "25 Personen"
+      ],
+      [
+       "davon Lehrlinge:",
+       "1"
+      ]
+     ],
+     "text": "Angabe Eintrag\nFirmenname: Sonnenschutz Gräub AG\nGeschäftsdomizil: 5496 München\nTelefon: +41 43 827 20 82\nSachbearbeiter: Sabine Fröhlich\nGründungsjahr: 1958\nBelegschaft: 25 Personen\ndavon Lehrlinge: 1"
+    },
+    {
+     "kind": "printed",
+     "text": "Referenzobjekte (Objekt, Bauherr, Jahr)"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- nach Tests der Klassen -> Integration",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "-> Was ist das Ziel jeder Aufgabe?",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Verteilung der Software des Systems auf die Hardware",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Ort, Datum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "München, 27.01.2025",
+     "source": "font"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    }
+   ],
+   "blank": false,
+   "template": "unternehmer"
+  },
+  {
+   "page": 2,
+   "text": "Fröhlich Storenbau AG\nSchulhausstrasse 43, 6765 St. Gallen\nTel. 038 957 15 41\nSchadenmeldung\nName:\nLukas Meier\nAdresse:\nMühlegasse 3, 4946 Winterthur\nSchadendatum:\n07.04.2026\nArt des Schadens:\nWasser\nFeuer\nGlasbruch\nDiebstahl\nElementar\nSchilderung des Hergangs\n- Jeder Index i von x steht für einen bestimmten Wert k aus x\n- having - Klausel\nSchnittstelle in Java\n- Testfall Identifikation\nGeschätzter Schaden in CHF:\n28'893.34\nUnterschrift:\nEINGEGANGEN 05.03.2026",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Fröhlich Storenbau AG"
+    },
+    {
+     "kind": "printed",
+     "text": "Schulhausstrasse 43, 6765 St. Gallen"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 038 957 15 41"
+    },
+    {
+     "kind": "printed",
+     "text": "Schadenmeldung"
+    },
+    {
+     "kind": "printed",
+     "text": "Name:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Lukas Meier",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Adresse:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Mühlegasse 3, 4946 Winterthur",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Schadendatum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "07.04.2026",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Art des Schadens:"
+    },
+    {
+     "kind": "printed",
+     "text": "Wasser"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Wasser",
+     "checked": true
+    },
+    {
+     "kind": "printed",
+     "text": "Feuer"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Feuer",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Glasbruch"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Glasbruch",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Diebstahl"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Diebstahl",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Elementar"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Elementar",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Schilderung des Hergangs"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Jeder Index i von x steht für einen bestimmten Wert k aus x",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- having - Klausel",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Schnittstelle in Java",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Testfall Identifikation",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Geschätzter Schaden in CHF:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "28'893.34",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Unterschrift:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    },
+    {
+     "kind": "printed",
+     "text": "EINGEGANGEN 05.03.2026",
+     "stamp": true
+    }
+   ],
+   "blank": false,
+   "template": "schaden"
+  }
+ ],
+ "fonts": {
+  "printed": "arial.ttf",
+  "handwriting": "Inkfree.ttf"
+ },
+ "handwriting_source": "fhswf/german_handwriting (AFL-3.0) for source=real regions",
+ "synthetic": true
+}

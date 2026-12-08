@@ -1,0 +1,286 @@
+{
+ "id": "forms_hw_de_07",
+ "profile": "forms_hw",
+ "lang": "de",
+ "n_pages": 2,
+ "dpi": 200,
+ "degradation": "scan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Fröhlich Storenbau AG\nBahnhofstrasse 96, 7833 Düsseldorf\nTel. 038 408 19 14\nProtokoll Baustellenbegehung\nProjekt: Sanierung Gartenweg 21, München\nDatum: 03.01.2024   Teilnehmer: Rüdiger Fröhlich, Anna Gräub, Rüdiger Meier\nTraktandum 1: Mängel\n- Anwendungsbereiche\nDatenschutz gewährleistet Privatsphäre.\n- Navigation in beide Richtungen möglich\nTraktandum 2: Kosten\nalter table Tabellenname drop Spaltenname\n- häufig wollen Partnerschaften keine Kinder\n- public (sichtbar für alle anderen Klassen)\ndateadd (unit, betrag, moment1)\nPendenzen\nWer Was Bis\nSchärer Assoziationen 15.06.2023\nKüng -> zu frühe Betrachtung von Sonderfällen 25.03.2025\nWeber \"11. \"\"Gute\"\" Beschreibung\" 01.09.2023\nNächste Begehung / Notizen\n=> unterschiedliche Arten\nMusikwettbewerbe fördern junge Talente.\nEin Wunsch erhellt.",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Fröhlich Storenbau AG"
+    },
+    {
+     "kind": "printed",
+     "text": "Bahnhofstrasse 96, 7833 Düsseldorf"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 038 408 19 14"
+    },
+    {
+     "kind": "printed",
+     "text": "Protokoll Baustellenbegehung"
+    },
+    {
+     "kind": "printed",
+     "text": "Projekt: Sanierung Gartenweg 21, München"
+    },
+    {
+     "kind": "printed",
+     "text": "Datum: 03.01.2024   Teilnehmer: Rüdiger Fröhlich, Anna Gräub, Rüdiger Meier"
+    },
+    {
+     "kind": "printed",
+     "text": "Traktandum 1: Mängel"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Anwendungsbereiche",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Datenschutz gewährleistet Privatsphäre.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Navigation in beide Richtungen möglich",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Traktandum 2: Kosten"
+    },
+    {
+     "kind": "handwritten",
+     "text": "alter table Tabellenname drop Spaltenname",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- häufig wollen Partnerschaften keine Kinder",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- public (sichtbar für alle anderen Klassen)",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "dateadd (unit, betrag, moment1)",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Pendenzen"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Schärer",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Assoziationen",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "15.06.2023",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Küng",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "-> zu frühe Betrachtung von Sonderfällen",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "25.03.2025",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Weber",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "\"11. \"\"Gute\"\" Beschreibung\"",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "01.09.2023",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Wer",
+       "Was",
+       "Bis"
+      ],
+      [
+       "Schärer",
+       "Assoziationen",
+       "15.06.2023"
+      ],
+      [
+       "Küng",
+       "-> zu frühe Betrachtung von Sonderfällen",
+       "25.03.2025"
+      ],
+      [
+       "Weber",
+       "\"11. \"\"Gute\"\" Beschreibung\"",
+       "01.09.2023"
+      ]
+     ],
+     "text": "Wer Was Bis\nSchärer Assoziationen 15.06.2023\nKüng -> zu frühe Betrachtung von Sonderfällen 25.03.2025\nWeber \"11. \"\"Gute\"\" Beschreibung\" 01.09.2023"
+    },
+    {
+     "kind": "printed",
+     "text": "Nächste Begehung / Notizen"
+    },
+    {
+     "kind": "handwritten",
+     "text": "=> unterschiedliche Arten",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Musikwettbewerbe fördern junge Talente.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Ein Wunsch erhellt.",
+     "source": "real"
+    }
+   ],
+   "blank": false,
+   "template": "protokoll"
+  },
+  {
+   "page": 2,
+   "text": "Hässig Sanitär AG\nMühlegasse 71, 2870 Bern\nTel. 061 985 36 76\nRechnung RE-2026-417772\nBrigitte Meier, Kirchgasse 59, 5498 Basel\nPos Bezeichnung Menge Betrag\n1 Schulung 5 51'243.28\n2 Transport 108 35'492.74\n3 Stundenaufwand 9 41'749.55\n4 Lizenz 27 12'842.98\nZahlbar innert 30 Tagen auf CH39 5048 1895 3786 4526 974\nVergleichsausdrücke\n1. Akteure ermitteln\nVisum:\nTK\nBEZAHLT 23.01.2026",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Hässig Sanitär AG"
+    },
+    {
+     "kind": "printed",
+     "text": "Mühlegasse 71, 2870 Bern"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 061 985 36 76"
+    },
+    {
+     "kind": "printed",
+     "text": "Rechnung RE-2026-417772"
+    },
+    {
+     "kind": "printed",
+     "text": "Brigitte Meier, Kirchgasse 59, 5498 Basel"
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Pos",
+       "Bezeichnung",
+       "Menge",
+       "Betrag"
+      ],
+      [
+       "1",
+       "Schulung",
+       "5",
+       "51'243.28"
+      ],
+      [
+       "2",
+       "Transport",
+       "108",
+       "35'492.74"
+      ],
+      [
+       "3",
+       "Stundenaufwand",
+       "9",
+       "41'749.55"
+      ],
+      [
+       "4",
+       "Lizenz",
+       "27",
+       "12'842.98"
+      ]
+     ],
+     "text": "Pos Bezeichnung Menge Betrag\n1 Schulung 5 51'243.28\n2 Transport 108 35'492.74\n3 Stundenaufwand 9 41'749.55\n4 Lizenz 27 12'842.98"
+    },
+    {
+     "kind": "printed",
+     "text": "Zahlbar innert 30 Tagen auf CH39 5048 1895 3786 4526 974"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Vergleichsausdrücke",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "1. Akteure ermitteln",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Visum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "TK",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "BEZAHLT 23.01.2026",
+     "stamp": true
+    }
+   ],
+   "blank": false,
+   "template": "rechnung"
+  }
+ ],
+ "fonts": {
+  "printed": "arial.ttf",
+  "handwriting": "Inkfree.ttf"
+ },
+ "handwriting_source": "fhswf/german_handwriting (AFL-3.0) for source=real regions",
+ "synthetic": true
+}

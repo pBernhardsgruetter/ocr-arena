@@ -1,0 +1,393 @@
+{
+ "id": "forms_hw_de_09",
+ "profile": "forms_hw",
+ "lang": "de",
+ "n_pages": 2,
+ "dpi": 200,
+ "degradation": "scan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Weber Malerei GmbH\nSchulhausstrasse 71, 8848 Basel\nTel. 034 809 14 49\nLieferschein LS-2025-809597\nEmpfänger: Anna Fröhlich, Bahnhofstrasse 9, 1734 Chur\nPos Artikel Bestellt Geliefert\n1 Beratung 13 13\n2 Reinigung 36 36\n3 Stundenaufwand 12 12\n4 Schulung 10 8\nBemerkung Empfänger\nund den bisherigen Update Vektoren\n- einteilung notwendigen Tätigkeiten\nDatum:\n11.01.2026\nWare erhalten:\nGEPRÜFT 15.10.2024",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Weber Malerei GmbH"
+    },
+    {
+     "kind": "printed",
+     "text": "Schulhausstrasse 71, 8848 Basel"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 034 809 14 49"
+    },
+    {
+     "kind": "printed",
+     "text": "Lieferschein LS-2025-809597"
+    },
+    {
+     "kind": "printed",
+     "text": "Empfänger: Anna Fröhlich, Bahnhofstrasse 9, 1734 Chur"
+    },
+    {
+     "kind": "handwritten",
+     "text": "13",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "36",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "12",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "8",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Pos",
+       "Artikel",
+       "Bestellt",
+       "Geliefert"
+      ],
+      [
+       "1",
+       "Beratung",
+       "13",
+       "13"
+      ],
+      [
+       "2",
+       "Reinigung",
+       "36",
+       "36"
+      ],
+      [
+       "3",
+       "Stundenaufwand",
+       "12",
+       "12"
+      ],
+      [
+       "4",
+       "Schulung",
+       "10",
+       "8"
+      ]
+     ],
+     "text": "Pos Artikel Bestellt Geliefert\n1 Beratung 13 13\n2 Reinigung 36 36\n3 Stundenaufwand 12 12\n4 Schulung 10 8"
+    },
+    {
+     "kind": "printed",
+     "text": "Bemerkung Empfänger"
+    },
+    {
+     "kind": "handwritten",
+     "text": "und den bisherigen Update Vektoren",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- einteilung notwendigen Tätigkeiten",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Datum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "11.01.2026",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Ware erhalten:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    },
+    {
+     "kind": "printed",
+     "text": "GEPRÜFT 15.10.2024",
+     "stamp": true
+    }
+   ],
+   "blank": false,
+   "template": "lieferschein"
+  },
+  {
+   "page": 2,
+   "text": "Bühler Haustechnik AG\nMühlegasse 44, 7893 Winterthur\nTel. 078 620 55 17\nArbeitsrapport Nr. 1520\nKunde:\nLukas Zürcher\nObjekt:\nMühlegasse 40, 3389 Bern\nAuftrag:\n7. Include-Beziehungen\nDatum Mitarbeiter Std. Ausgeführte Arbeiten\n02.12. Mara 3,0 Suchen mit Mustern\n28.02. Jürgen 2,0 Ein Lied erfreut.\n26.05. Jürgen 5,5 - Temporäre Objektverbindungen\n09.08. Anna 4,0 - wird mit 'session_start()' gestartet\n28.06. Jürgen 5,0 OOA zu OOD\nBemerkungen\nVererbungsgebundener Polymorphismus\nFortsetzung bei Textumfluss\nDatenschutz gewährleistet Privatsphäre.\nEin Gefühl berührt.\nVisum Kunde:\nVisum Monteur:",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Bühler Haustechnik AG"
+    },
+    {
+     "kind": "printed",
+     "text": "Mühlegasse 44, 7893 Winterthur"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 078 620 55 17"
+    },
+    {
+     "kind": "printed",
+     "text": "Arbeitsrapport Nr. 1520"
+    },
+    {
+     "kind": "printed",
+     "text": "Kunde:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Lukas Zürcher",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Objekt:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Mühlegasse 40, 3389 Bern",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Auftrag:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "7. Include-Beziehungen",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "02.12.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Mara",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "3,0",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Suchen mit Mustern",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "28.02.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Jürgen",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "2,0",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Ein Lied erfreut.",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "26.05.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Jürgen",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "5,5",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Temporäre Objektverbindungen",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "09.08.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Anna",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "4,0",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "- wird mit 'session_start()' gestartet",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "28.06.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Jürgen",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "5,0",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "OOA zu OOD",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Datum",
+       "Mitarbeiter",
+       "Std.",
+       "Ausgeführte Arbeiten"
+      ],
+      [
+       "02.12.",
+       "Mara",
+       "3,0",
+       "Suchen mit Mustern"
+      ],
+      [
+       "28.02.",
+       "Jürgen",
+       "2,0",
+       "Ein Lied erfreut."
+      ],
+      [
+       "26.05.",
+       "Jürgen",
+       "5,5",
+       "- Temporäre Objektverbindungen"
+      ],
+      [
+       "09.08.",
+       "Anna",
+       "4,0",
+       "- wird mit 'session_start()' gestartet"
+      ],
+      [
+       "28.06.",
+       "Jürgen",
+       "5,0",
+       "OOA zu OOD"
+      ]
+     ],
+     "text": "Datum Mitarbeiter Std. Ausgeführte Arbeiten\n02.12. Mara 3,0 Suchen mit Mustern\n28.02. Jürgen 2,0 Ein Lied erfreut.\n26.05. Jürgen 5,5 - Temporäre Objektverbindungen\n09.08. Anna 4,0 - wird mit 'session_start()' gestartet\n28.06. Jürgen 5,0 OOA zu OOD"
+    },
+    {
+     "kind": "printed",
+     "text": "Bemerkungen"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Vererbungsgebundener Polymorphismus",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Fortsetzung bei Textumfluss",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Datenschutz gewährleistet Privatsphäre.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Ein Gefühl berührt.",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Visum Kunde:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    },
+    {
+     "kind": "printed",
+     "text": "Visum Monteur:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    }
+   ],
+   "blank": false,
+   "template": "rapport"
+  }
+ ],
+ "fonts": {
+  "printed": "arial.ttf",
+  "handwriting": "Inkfree.ttf"
+ },
+ "handwriting_source": "fhswf/german_handwriting (AFL-3.0) for source=real regions",
+ "synthetic": true
+}

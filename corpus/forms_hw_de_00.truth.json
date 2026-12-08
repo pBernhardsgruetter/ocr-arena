@@ -1,0 +1,429 @@
+{
+ "id": "forms_hw_de_00",
+ "profile": "forms_hw",
+ "lang": "de",
+ "n_pages": 2,
+ "dpi": 200,
+ "degradation": "scan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Gräub Elektro AG\nMühlegasse 37, 9887 Chur\nTel. 063 287 12 26\nArbeitsrapport Nr. 8247\nKunde:\nJürgen Schärer\nObjekt:\nGartenweg 19, 7928 Basel\nAuftrag:\nzusammensetzung -> wie AG\nDatum Mitarbeiter Std. Ausgeführte Arbeiten\n08.12. Hans 7,0 - Präzise Formuliert\n16.02. Thomas 4,0 Oper vereint Musik und Drama.\n27.10. Thomas 2,5 man kann wie im normalen Python programmieren\n10.06. Jürgen 9,5 Produktionsfaktoren\n07.03. Sabine 6,0 KI erkennt Muster in Daten.\nBemerkungen\n- besitzt eigene Attribute\nSupermärkte verkaufen Lebensmittel.\n-> Tertiärfunktion: pol. Bildung und Erziehung, pol. Meinungs-\nin mehrere Teilmengen auf\nVisum Kunde:\nVisum Monteur:",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Gräub Elektro AG"
+    },
+    {
+     "kind": "printed",
+     "text": "Mühlegasse 37, 9887 Chur"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 063 287 12 26"
+    },
+    {
+     "kind": "printed",
+     "text": "Arbeitsrapport Nr. 8247"
+    },
+    {
+     "kind": "printed",
+     "text": "Kunde:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Jürgen Schärer",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Objekt:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Gartenweg 19, 7928 Basel",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Auftrag:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "zusammensetzung -> wie AG",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "08.12.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Hans",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "7,0",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Präzise Formuliert",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "16.02.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Thomas",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "4,0",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Oper vereint Musik und Drama.",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "27.10.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Thomas",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "2,5",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "man kann wie im normalen Python programmieren",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "10.06.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Jürgen",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "9,5",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Produktionsfaktoren",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "07.03.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Sabine",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "6,0",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "KI erkennt Muster in Daten.",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Datum",
+       "Mitarbeiter",
+       "Std.",
+       "Ausgeführte Arbeiten"
+      ],
+      [
+       "08.12.",
+       "Hans",
+       "7,0",
+       "- Präzise Formuliert"
+      ],
+      [
+       "16.02.",
+       "Thomas",
+       "4,0",
+       "Oper vereint Musik und Drama."
+      ],
+      [
+       "27.10.",
+       "Thomas",
+       "2,5",
+       "man kann wie im normalen Python programmieren"
+      ],
+      [
+       "10.06.",
+       "Jürgen",
+       "9,5",
+       "Produktionsfaktoren"
+      ],
+      [
+       "07.03.",
+       "Sabine",
+       "6,0",
+       "KI erkennt Muster in Daten."
+      ]
+     ],
+     "text": "Datum Mitarbeiter Std. Ausgeführte Arbeiten\n08.12. Hans 7,0 - Präzise Formuliert\n16.02. Thomas 4,0 Oper vereint Musik und Drama.\n27.10. Thomas 2,5 man kann wie im normalen Python programmieren\n10.06. Jürgen 9,5 Produktionsfaktoren\n07.03. Sabine 6,0 KI erkennt Muster in Daten."
+    },
+    {
+     "kind": "printed",
+     "text": "Bemerkungen"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- besitzt eigene Attribute",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Supermärkte verkaufen Lebensmittel.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "-> Tertiärfunktion: pol. Bildung und Erziehung, pol. Meinungs-",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "in mehrere Teilmengen auf",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Visum Kunde:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    },
+    {
+     "kind": "printed",
+     "text": "Visum Monteur:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    }
+   ],
+   "blank": false,
+   "template": "rapport"
+  },
+  {
+   "page": 2,
+   "text": "Zürcher Gartenbau\nHauptstrasse 42, 8269 Luzern\nTel. 072 879 26 69\nLieferschein LS-2024-948680\nEmpfänger: Sabine Müller, Hauptstrasse 77, 9098 Bern\nPos Artikel Bestellt Geliefert\n1 Büromaterial 38 38\n2 Transport 20 20\n3 Beratung 32 29\n4 Beratung 26 26\n5 Gutachten 28 27\n6 Reinigung 29 28\n7 Ersatzteil 32 32\nBemerkung Empfänger\nStudenten treffen sich in Cafés zum Lernen.\n- Überwachtes Lernen (supervised Learning)\nDatum:\n08.11.2026\nWare erhalten:\nGEPRÜFT 22.08.2024",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Zürcher Gartenbau"
+    },
+    {
+     "kind": "printed",
+     "text": "Hauptstrasse 42, 8269 Luzern"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 072 879 26 69"
+    },
+    {
+     "kind": "printed",
+     "text": "Lieferschein LS-2024-948680"
+    },
+    {
+     "kind": "printed",
+     "text": "Empfänger: Sabine Müller, Hauptstrasse 77, 9098 Bern"
+    },
+    {
+     "kind": "handwritten",
+     "text": "38",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "20",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "29",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "26",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "27",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "28",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "32",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Pos",
+       "Artikel",
+       "Bestellt",
+       "Geliefert"
+      ],
+      [
+       "1",
+       "Büromaterial",
+       "38",
+       "38"
+      ],
+      [
+       "2",
+       "Transport",
+       "20",
+       "20"
+      ],
+      [
+       "3",
+       "Beratung",
+       "32",
+       "29"
+      ],
+      [
+       "4",
+       "Beratung",
+       "26",
+       "26"
+      ],
+      [
+       "5",
+       "Gutachten",
+       "28",
+       "27"
+      ],
+      [
+       "6",
+       "Reinigung",
+       "29",
+       "28"
+      ],
+      [
+       "7",
+       "Ersatzteil",
+       "32",
+       "32"
+      ]
+     ],
+     "text": "Pos Artikel Bestellt Geliefert\n1 Büromaterial 38 38\n2 Transport 20 20\n3 Beratung 32 29\n4 Beratung 26 26\n5 Gutachten 28 27\n6 Reinigung 29 28\n7 Ersatzteil 32 32"
+    },
+    {
+     "kind": "printed",
+     "text": "Bemerkung Empfänger"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Studenten treffen sich in Cafés zum Lernen.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Überwachtes Lernen (supervised Learning)",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Datum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "08.11.2026",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Ware erhalten:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    },
+    {
+     "kind": "printed",
+     "text": "GEPRÜFT 22.08.2024",
+     "stamp": true
+    }
+   ],
+   "blank": false,
+   "template": "lieferschein"
+  }
+ ],
+ "fonts": {
+  "printed": "arial.ttf",
+  "handwriting": "Inkfree.ttf"
+ },
+ "handwriting_source": "fhswf/german_handwriting (AFL-3.0) for source=real regions",
+ "synthetic": true
+}

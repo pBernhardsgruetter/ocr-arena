@@ -1,0 +1,292 @@
+{
+ "id": "forms_hw_de_10",
+ "profile": "forms_hw",
+ "lang": "de",
+ "n_pages": 2,
+ "dpi": 200,
+ "degradation": "scan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Bühler Haustechnik AG\nHauptstrasse 4, 7537 München\nTel. 058 322 43 53\nRechnung RE-2024-762167\nThomas Gräub, Kirchgasse 54, 2172 Basel\nPos Bezeichnung Menge Betrag\n1 Schulung 38 52'983.98\n2 Montage 95 64'228.35\n3 Schulung 53 11'842.05\n4 Versicherungsprämie 8 92'841.66\n5 Versicherungsprämie 73 44'924.71\nZahlbar innert 30 Tagen auf CH42 0979 3140 2440 8234 213\nGenerische Klassen\nDie Kuckucksuhr schlägt die Stunde.\nVisum:\nHM\nBEZAHLT 24.12.2026",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Bühler Haustechnik AG"
+    },
+    {
+     "kind": "printed",
+     "text": "Hauptstrasse 4, 7537 München"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 058 322 43 53"
+    },
+    {
+     "kind": "printed",
+     "text": "Rechnung RE-2024-762167"
+    },
+    {
+     "kind": "printed",
+     "text": "Thomas Gräub, Kirchgasse 54, 2172 Basel"
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Pos",
+       "Bezeichnung",
+       "Menge",
+       "Betrag"
+      ],
+      [
+       "1",
+       "Schulung",
+       "38",
+       "52'983.98"
+      ],
+      [
+       "2",
+       "Montage",
+       "95",
+       "64'228.35"
+      ],
+      [
+       "3",
+       "Schulung",
+       "53",
+       "11'842.05"
+      ],
+      [
+       "4",
+       "Versicherungsprämie",
+       "8",
+       "92'841.66"
+      ],
+      [
+       "5",
+       "Versicherungsprämie",
+       "73",
+       "44'924.71"
+      ]
+     ],
+     "text": "Pos Bezeichnung Menge Betrag\n1 Schulung 38 52'983.98\n2 Montage 95 64'228.35\n3 Schulung 53 11'842.05\n4 Versicherungsprämie 8 92'841.66\n5 Versicherungsprämie 73 44'924.71"
+    },
+    {
+     "kind": "printed",
+     "text": "Zahlbar innert 30 Tagen auf CH42 0979 3140 2440 8234 213"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Generische Klassen",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Die Kuckucksuhr schlägt die Stunde.",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Visum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "HM",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "BEZAHLT 24.12.2026",
+     "stamp": true
+    }
+   ],
+   "blank": false,
+   "template": "rechnung"
+  },
+  {
+   "page": 2,
+   "text": "Weber Malerei GmbH\nGartenweg 22, 9904 Zürich\nTel. 065 689 75 95\nProtokoll Baustellenbegehung\nProjekt: Sanierung Gartenweg 73, Bern\nDatum: 27.06.2024   Teilnehmer: Brigitte Weber, Brigitte Müller, Sabine Schärer\nTraktandum 1: Mängel\n-> Sind Akteure Personen?\n1. Berechne eine Schätzung für w\nWechselseitige Beziehung zwischen Daten\nan die Weisung der Gesellschafter gebunden\nTraktandum 2: Sicherheit\n- Glaube an die Legalität der Verfahrensweisen\n2. Wettbewerbsbeeinflussung\n-> Beschreibung der Geschäftsprozesse\nPendenzen\nWer Was Bis\nHässig Wir treffen uns am nächsten Sonntag. 24.03.2026\nKüng - Einfaches Austauschen von Modellen 28.06.2025\nSchärer Ein Lachen steckt an. 26.02.2026\nNächste Begehung / Notizen\n-> Verlagerung vom primären auf den sekundären und dann\nkeine künstlichen Schlüssel bei Klassen notwendig\nOpen-Source-Software fördert Kollaboration.",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Weber Malerei GmbH"
+    },
+    {
+     "kind": "printed",
+     "text": "Gartenweg 22, 9904 Zürich"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 065 689 75 95"
+    },
+    {
+     "kind": "printed",
+     "text": "Protokoll Baustellenbegehung"
+    },
+    {
+     "kind": "printed",
+     "text": "Projekt: Sanierung Gartenweg 73, Bern"
+    },
+    {
+     "kind": "printed",
+     "text": "Datum: 27.06.2024   Teilnehmer: Brigitte Weber, Brigitte Müller, Sabine Schärer"
+    },
+    {
+     "kind": "printed",
+     "text": "Traktandum 1: Mängel"
+    },
+    {
+     "kind": "handwritten",
+     "text": "-> Sind Akteure Personen?",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "1. Berechne eine Schätzung für w",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Wechselseitige Beziehung zwischen Daten",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "an die Weisung der Gesellschafter gebunden",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Traktandum 2: Sicherheit"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Glaube an die Legalität der Verfahrensweisen",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "2. Wettbewerbsbeeinflussung",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "-> Beschreibung der Geschäftsprozesse",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Pendenzen"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Hässig",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Wir treffen uns am nächsten Sonntag.",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "24.03.2026",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Küng",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Einfaches Austauschen von Modellen",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "28.06.2025",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Schärer",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Ein Lachen steckt an.",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "26.02.2026",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Wer",
+       "Was",
+       "Bis"
+      ],
+      [
+       "Hässig",
+       "Wir treffen uns am nächsten Sonntag.",
+       "24.03.2026"
+      ],
+      [
+       "Küng",
+       "- Einfaches Austauschen von Modellen",
+       "28.06.2025"
+      ],
+      [
+       "Schärer",
+       "Ein Lachen steckt an.",
+       "26.02.2026"
+      ]
+     ],
+     "text": "Wer Was Bis\nHässig Wir treffen uns am nächsten Sonntag. 24.03.2026\nKüng - Einfaches Austauschen von Modellen 28.06.2025\nSchärer Ein Lachen steckt an. 26.02.2026"
+    },
+    {
+     "kind": "printed",
+     "text": "Nächste Begehung / Notizen"
+    },
+    {
+     "kind": "handwritten",
+     "text": "-> Verlagerung vom primären auf den sekundären und dann",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "keine künstlichen Schlüssel bei Klassen notwendig",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Open-Source-Software fördert Kollaboration.",
+     "source": "real"
+    }
+   ],
+   "blank": false,
+   "template": "protokoll"
+  }
+ ],
+ "fonts": {
+  "printed": "arial.ttf",
+  "handwriting": "Inkfree.ttf"
+ },
+ "handwriting_source": "fhswf/german_handwriting (AFL-3.0) for source=real regions",
+ "synthetic": true
+}
