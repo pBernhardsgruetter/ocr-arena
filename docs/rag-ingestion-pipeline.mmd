@@ -1,0 +1,80 @@
+---
+title: Agentic RAG – Ingestion-Pipeline (Zielbild)
+config:
+  flowchart:
+    wrappingWidth: 320
+    nodeSpacing: 40
+    rankSpacing: 50
+---
+flowchart TB
+    src[("Kundendaten 5 TB<br/>Fileshare")]
+    arena[["OCR-Arena<br/>100–200 Kundenseiten<br/>korrigierte Wahrheit, Metriken pro Feld"]]
+
+    subgraph ING["① Ingestion (offline, Batch)"]
+        direction TB
+        triage["Triage pro Datei<br/>Duplikate per Hash entfernen<br/>Dateityp prüfen, Seiten splitten"]
+        textlayer["Textlayer extrahieren<br/>PDF mit Text – kostenlos"]
+        pass1["Pass 1: PaddleOCR-VL (lokal)<br/>~1.4 s/Seite + Layout-Erkennung"]
+        router{"Eskalations-Router<br/>Handschrift erkannt?<br/>wenig Text bei viel Tinte?<br/>Formular / Tabelle?"}
+        pass2["Pass 2: Gemini 4 Hydrogen (Batch-API)<br/>nur Handschrift-Ausschnitte, pro Seite<br/>wörtlich, [?] statt raten"]
+        validate["Validierung – alle Seiten<br/>Pass 1 ↔ Pass 2 abgleichen<br/>gedruckte Wiederholungen prüfen<br/>Summen, MwSt, Prüfziffern"]
+        structure["Strukturieren<br/>Abschrift → Markdown + Tabellen<br/>Seitenanker, günstiges Text-LLM"]
+    end
+
+    subgraph STORE["② Speicher + Index"]
+        direction TB
+        blob[("Blob Storage<br/>Markdown pro Seite<br/>Seitenbild (PNG)<br/>Metadaten + Flags")]
+        chunk["Chunking + Text-Embedding<br/>Metadaten: Dokument, Seite, Flags"]
+        imgemb["Bild-Embedding (optional)<br/>Qwen3-VL-Emb / Mistral @1036 px"]
+        weaviate[("Weaviate<br/>Hybrid: BM25 + Text-Vektor<br/>optional 2. Vektor: Bild")]
+    end
+
+    subgraph QUERY["③ Abfrage (online)"]
+        direction TB
+        user(["Nutzer"])
+        agent["RAG-Agent<br/>Hybrid-Suche + Metadaten-Filter"]
+        lazy["Lesen bei Bedarf<br/>Treffer mit Flag: VLM liest Seitenbild<br/>zweimal, vergleicht, speichert"]
+        answer["Antwort mit Quelle<br/>Dokument, Seite, Seitenbild"]
+    end
+
+    src --> triage
+    triage -- "Text vorhanden" --> textlayer
+    triage -- "Scan" --> pass1
+    pass1 --> router
+    router -- "unsicher" --> pass2
+    router -- "unauffällig" --> validate
+    pass2 --> validate
+    textlayer --> validate
+    validate -- "Abweichung → Flag" --> structure
+    structure --> blob
+    blob --> chunk
+    blob -.-> imgemb
+    chunk --> weaviate
+    imgemb -.-> weaviate
+
+    user --> agent
+    agent -- "Suche" --> weaviate
+    agent -- "Treffer mit Flag" --> lazy
+    lazy -- "Seitenbild lesen,<br/>Abschrift zurückschreiben" --> blob
+    agent --> answer
+
+    weaviate ~~~ user
+
+    arena -. "Schwellwerte" .-> router
+    arena -. "Modell + Prompt" .-> pass2
+
+    classDef cheap fill:#b2f2bb,stroke:#2f9e44,color:#1b4d26
+    classDef costly fill:#ffd8a8,stroke:#e8590c,color:#7a2e05
+    classDef check fill:#ffc9c9,stroke:#e03131,color:#7a1414
+    classDef route fill:#ffec99,stroke:#f08c00,color:#6b3d00
+    classDef store fill:#d0ebff,stroke:#1971c2,color:#0b3a66
+    classDef ext fill:#dee2e6,stroke:#495057,color:#212529
+    classDef opt fill:#e5dbff,stroke:#7048e8,color:#3b1f8f,stroke-dasharray: 5 3
+
+    class textlayer,pass1,structure,chunk cheap
+    class pass2,lazy costly
+    class validate check
+    class router,triage route
+    class blob,weaviate store
+    class src,arena,user,agent,answer ext
+    class imgemb opt
