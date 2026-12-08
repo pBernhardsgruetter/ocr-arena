@@ -41,7 +41,14 @@ recall, table cell F1, reading order, sec/page, 500-page ETA, peak RAM, $/1k pag
 ## Caveats
 Synthetic corpus: exact truth, but simulated scans/handwriting. Real customer pages will score worse;
 treat results as relative. To add real documents, put `x.pdf` + `x.truth.json` (same schema as the
-generated ones) into `corpus/`. KDL is AGPL-3.0; its adapter sends whole pages (the model card describes a
+generated ones) into `corpus/`.
+
+`corpus/forms_hw_de_*` (12 docs, 24 pages) are Swiss business forms (Arbeitsrapport, Protokoll,
+Schadenmeldung, Lieferschein, Rechnung, Unternehmerformular) with **real handwriting** in the free-text
+fields, cut out of photos from [fhswf/german_handwriting](https://huggingface.co/datasets/fhswf/german_handwriting)
+(AFL-3.0, see `corpus/LICENSE-handwriting.md`). Short fields (names, dates, amounts) still use font
+handwriting; each handwritten truth region says `"source": "real"` or `"font"`. Rebuild with
+`python tools/build_synth_forms.py` (downloads ~1.1 GB into `.cache/hw` on first run). KDL is AGPL-3.0; its adapter sends whole pages (the model card describes a
 layout-crop pipeline), so treat its score as a lower bound.
 
 Layout: `arena/docgen` (corpus) · `arena/engines` · `arena/metrics` · `arena/runner.py` (isolated process per engine×doc)

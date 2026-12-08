@@ -1,0 +1,454 @@
+{
+ "id": "forms_hw_de_03",
+ "profile": "forms_hw",
+ "lang": "de",
+ "n_pages": 2,
+ "dpi": 200,
+ "degradation": "scan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Bühler Haustechnik AG\nMühlegasse 69, 7357 St. Gallen\nTel. 073 810 53 96\nLieferschein LS-2023-916008\nEmpfänger: Ursula Hässig, Schulhausstrasse 57, 9224 Luzern\nPos Artikel Bestellt Geliefert\n1 Gutachten 6 6\n2 Beratung 39 39\n3 Reinigung 8 8\n4 Reinigung 26 23\n5 Wartungsvertrag 21 19\n6 Gutachten 18 18\n7 Lizenz 24 24\nBemerkung Empfänger\n- Theorie testen: deduktiv, kausale Inferenz\nOrganisatorische Rahmenbedingungen:\nDatum:\n18.03.2023\nWare erhalten:\nGEPRÜFT 18.12.2024",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Bühler Haustechnik AG"
+    },
+    {
+     "kind": "printed",
+     "text": "Mühlegasse 69, 7357 St. Gallen"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 073 810 53 96"
+    },
+    {
+     "kind": "printed",
+     "text": "Lieferschein LS-2023-916008"
+    },
+    {
+     "kind": "printed",
+     "text": "Empfänger: Ursula Hässig, Schulhausstrasse 57, 9224 Luzern"
+    },
+    {
+     "kind": "handwritten",
+     "text": "6",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "39",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "8",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "23",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "19",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "18",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "24",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Pos",
+       "Artikel",
+       "Bestellt",
+       "Geliefert"
+      ],
+      [
+       "1",
+       "Gutachten",
+       "6",
+       "6"
+      ],
+      [
+       "2",
+       "Beratung",
+       "39",
+       "39"
+      ],
+      [
+       "3",
+       "Reinigung",
+       "8",
+       "8"
+      ],
+      [
+       "4",
+       "Reinigung",
+       "26",
+       "23"
+      ],
+      [
+       "5",
+       "Wartungsvertrag",
+       "21",
+       "19"
+      ],
+      [
+       "6",
+       "Gutachten",
+       "18",
+       "18"
+      ],
+      [
+       "7",
+       "Lizenz",
+       "24",
+       "24"
+      ]
+     ],
+     "text": "Pos Artikel Bestellt Geliefert\n1 Gutachten 6 6\n2 Beratung 39 39\n3 Reinigung 8 8\n4 Reinigung 26 23\n5 Wartungsvertrag 21 19\n6 Gutachten 18 18\n7 Lizenz 24 24"
+    },
+    {
+     "kind": "printed",
+     "text": "Bemerkung Empfänger"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Theorie testen: deduktiv, kausale Inferenz",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Organisatorische Rahmenbedingungen:",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Datum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "18.03.2023",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Ware erhalten:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    },
+    {
+     "kind": "printed",
+     "text": "GEPRÜFT 18.12.2024",
+     "stamp": true
+    }
+   ],
+   "blank": false,
+   "template": "lieferschein"
+  },
+  {
+   "page": 2,
+   "text": "Zürcher Gartenbau\nHauptstrasse 73, 7586 München\nTel. 042 512 83 31\nArbeitsrapport Nr. 3094\nKunde:\nAnna Zürcher\nObjekt:\nKirchgasse 58, 6047 Bern\nAuftrag:\nArchitektur prägt unsere Umgebung.\nDatum Mitarbeiter Std. Ausgeführte Arbeiten\n03.03. Ursula 5,5 -> berufliche Stellung\n16.12. Rüdiger 6,5 -> individuel erworben:\n10.06. Rüdiger 2,0 werden zur Förderung von Künstlern\n19.09. Hans 2,5 Themenbereiche\n12.10. Rüdiger 8,5 - Unabhängige Datenverwaltung\n14.12. Rüdiger 1,5 Die Fledermaus flattert durch die Nacht.\nBemerkungen\n-> Berufszugehörigkeit\nInternet verbindet Menschen weltweit.\nMein Lieblingsgetränk ist heiße Schokolade.\nVisum Kunde:\nVisum Monteur:",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Zürcher Gartenbau"
+    },
+    {
+     "kind": "printed",
+     "text": "Hauptstrasse 73, 7586 München"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 042 512 83 31"
+    },
+    {
+     "kind": "printed",
+     "text": "Arbeitsrapport Nr. 3094"
+    },
+    {
+     "kind": "printed",
+     "text": "Kunde:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Anna Zürcher",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Objekt:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Kirchgasse 58, 6047 Bern",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Auftrag:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Architektur prägt unsere Umgebung.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "03.03.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Ursula",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "5,5",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "-> berufliche Stellung",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "16.12.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Rüdiger",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "6,5",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "-> individuel erworben:",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "10.06.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Rüdiger",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "2,0",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "werden zur Förderung von Künstlern",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "19.09.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Hans",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "2,5",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Themenbereiche",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "12.10.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Rüdiger",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "8,5",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Unabhängige Datenverwaltung",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "14.12.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Rüdiger",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "1,5",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Die Fledermaus flattert durch die Nacht.",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Datum",
+       "Mitarbeiter",
+       "Std.",
+       "Ausgeführte Arbeiten"
+      ],
+      [
+       "03.03.",
+       "Ursula",
+       "5,5",
+       "-> berufliche Stellung"
+      ],
+      [
+       "16.12.",
+       "Rüdiger",
+       "6,5",
+       "-> individuel erworben:"
+      ],
+      [
+       "10.06.",
+       "Rüdiger",
+       "2,0",
+       "werden zur Förderung von Künstlern"
+      ],
+      [
+       "19.09.",
+       "Hans",
+       "2,5",
+       "Themenbereiche"
+      ],
+      [
+       "12.10.",
+       "Rüdiger",
+       "8,5",
+       "- Unabhängige Datenverwaltung"
+      ],
+      [
+       "14.12.",
+       "Rüdiger",
+       "1,5",
+       "Die Fledermaus flattert durch die Nacht."
+      ]
+     ],
+     "text": "Datum Mitarbeiter Std. Ausgeführte Arbeiten\n03.03. Ursula 5,5 -> berufliche Stellung\n16.12. Rüdiger 6,5 -> individuel erworben:\n10.06. Rüdiger 2,0 werden zur Förderung von Künstlern\n19.09. Hans 2,5 Themenbereiche\n12.10. Rüdiger 8,5 - Unabhängige Datenverwaltung\n14.12. Rüdiger 1,5 Die Fledermaus flattert durch die Nacht."
+    },
+    {
+     "kind": "printed",
+     "text": "Bemerkungen"
+    },
+    {
+     "kind": "handwritten",
+     "text": "-> Berufszugehörigkeit",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Internet verbindet Menschen weltweit.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Mein Lieblingsgetränk ist heiße Schokolade.",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Visum Kunde:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    },
+    {
+     "kind": "printed",
+     "text": "Visum Monteur:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    }
+   ],
+   "blank": false,
+   "template": "rapport"
+  }
+ ],
+ "fonts": {
+  "printed": "arial.ttf",
+  "handwriting": "Inkfree.ttf"
+ },
+ "handwriting_source": "fhswf/german_handwriting (AFL-3.0) for source=real regions",
+ "synthetic": true
+}

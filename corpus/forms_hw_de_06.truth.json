@@ -1,0 +1,428 @@
+{
+ "id": "forms_hw_de_06",
+ "profile": "forms_hw",
+ "lang": "de",
+ "n_pages": 2,
+ "dpi": 200,
+ "degradation": "scan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Weber Malerei GmbH\nMühlegasse 35, 7189 Winterthur\nTel. 066 710 75 86\nArbeitsrapport Nr. 9174\nKunde:\nBrigitte Fröhlich\nObjekt:\nSchulhausstrasse 23, 6934 München\nAuftrag:\n- Alle Tags müssen geschlossen werden\nDatum Mitarbeiter Std. Ausgeführte Arbeiten\n11.10. Anna 5,0 weiter verkleinern.\n18.08. Sabine 8,5 Wer legt Webstandards fest?\n19.01. Anna 2,5 Museen bewahren kulturelle Schätze.\n23.09. Mara 7,5 Missbrauch an.\n01.01. Thomas 4,5 optimiert für die Zielplattform (MKL, cuDNN, ..)\n25.01. Ursula 6,0 Ein Traum erwacht.\nBemerkungen\nEscape - Sequenzen innerhalb des Strings :\nHaftung der AG -> Gesamtvermögen der Gesellschaft\nDie Familie sorgt für Schutz und Geborgenheit (emotionale\nGeoinformatik analysiert räumliche Daten.\nVisum Kunde:\nVisum Monteur:",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Weber Malerei GmbH"
+    },
+    {
+     "kind": "printed",
+     "text": "Mühlegasse 35, 7189 Winterthur"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 066 710 75 86"
+    },
+    {
+     "kind": "printed",
+     "text": "Arbeitsrapport Nr. 9174"
+    },
+    {
+     "kind": "printed",
+     "text": "Kunde:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Brigitte Fröhlich",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Objekt:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Schulhausstrasse 23, 6934 München",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Auftrag:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Alle Tags müssen geschlossen werden",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "11.10.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Anna",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "5,0",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "weiter verkleinern.",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "18.08.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Sabine",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "8,5",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Wer legt Webstandards fest?",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "19.01.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Anna",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "2,5",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Museen bewahren kulturelle Schätze.",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "23.09.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Mara",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "7,5",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Missbrauch an.",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "01.01.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Thomas",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "4,5",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "optimiert für die Zielplattform (MKL, cuDNN, ..)",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "25.01.",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Ursula",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "6,0",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Ein Traum erwacht.",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Datum",
+       "Mitarbeiter",
+       "Std.",
+       "Ausgeführte Arbeiten"
+      ],
+      [
+       "11.10.",
+       "Anna",
+       "5,0",
+       "weiter verkleinern."
+      ],
+      [
+       "18.08.",
+       "Sabine",
+       "8,5",
+       "Wer legt Webstandards fest?"
+      ],
+      [
+       "19.01.",
+       "Anna",
+       "2,5",
+       "Museen bewahren kulturelle Schätze."
+      ],
+      [
+       "23.09.",
+       "Mara",
+       "7,5",
+       "Missbrauch an."
+      ],
+      [
+       "01.01.",
+       "Thomas",
+       "4,5",
+       "optimiert für die Zielplattform (MKL, cuDNN, ..)"
+      ],
+      [
+       "25.01.",
+       "Ursula",
+       "6,0",
+       "Ein Traum erwacht."
+      ]
+     ],
+     "text": "Datum Mitarbeiter Std. Ausgeführte Arbeiten\n11.10. Anna 5,0 weiter verkleinern.\n18.08. Sabine 8,5 Wer legt Webstandards fest?\n19.01. Anna 2,5 Museen bewahren kulturelle Schätze.\n23.09. Mara 7,5 Missbrauch an.\n01.01. Thomas 4,5 optimiert für die Zielplattform (MKL, cuDNN, ..)\n25.01. Ursula 6,0 Ein Traum erwacht."
+    },
+    {
+     "kind": "printed",
+     "text": "Bemerkungen"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Escape - Sequenzen innerhalb des Strings :",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Haftung der AG -> Gesamtvermögen der Gesellschaft",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Die Familie sorgt für Schutz und Geborgenheit (emotionale",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Geoinformatik analysiert räumliche Daten.",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Visum Kunde:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    },
+    {
+     "kind": "printed",
+     "text": "Visum Monteur:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    }
+   ],
+   "blank": false,
+   "template": "rapport"
+  },
+  {
+   "page": 2,
+   "text": "Weber Malerei GmbH\nBahnhofstrasse 20, 1163 Köln\nTel. 032 731 79 19\nLieferschein LS-2024-364156\nEmpfänger: Jürgen Schärer, Mühlegasse 15, 8190 Düsseldorf\nPos Artikel Bestellt Geliefert\n1 Lizenz 32 29\n2 Montage 33 33\n3 Reinigung 17 15\n4 Montage 4 4\nBemerkung Empfänger\n- Instanz-basiertes Lernen\n-> zu detaillierte Beschreibung der Geschäftsprozesse\nModellschichten\nDatum:\n21.08.2026\nWare erhalten:\nGEPRÜFT 14.08.2023",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Weber Malerei GmbH"
+    },
+    {
+     "kind": "printed",
+     "text": "Bahnhofstrasse 20, 1163 Köln"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 032 731 79 19"
+    },
+    {
+     "kind": "printed",
+     "text": "Lieferschein LS-2024-364156"
+    },
+    {
+     "kind": "printed",
+     "text": "Empfänger: Jürgen Schärer, Mühlegasse 15, 8190 Düsseldorf"
+    },
+    {
+     "kind": "handwritten",
+     "text": "29",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "33",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "15",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "4",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Pos",
+       "Artikel",
+       "Bestellt",
+       "Geliefert"
+      ],
+      [
+       "1",
+       "Lizenz",
+       "32",
+       "29"
+      ],
+      [
+       "2",
+       "Montage",
+       "33",
+       "33"
+      ],
+      [
+       "3",
+       "Reinigung",
+       "17",
+       "15"
+      ],
+      [
+       "4",
+       "Montage",
+       "4",
+       "4"
+      ]
+     ],
+     "text": "Pos Artikel Bestellt Geliefert\n1 Lizenz 32 29\n2 Montage 33 33\n3 Reinigung 17 15\n4 Montage 4 4"
+    },
+    {
+     "kind": "printed",
+     "text": "Bemerkung Empfänger"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Instanz-basiertes Lernen",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "-> zu detaillierte Beschreibung der Geschäftsprozesse",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Modellschichten",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Datum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "21.08.2026",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Ware erhalten:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    },
+    {
+     "kind": "printed",
+     "text": "GEPRÜFT 14.08.2023",
+     "stamp": true
+    }
+   ],
+   "blank": false,
+   "template": "lieferschein"
+  }
+ ],
+ "fonts": {
+  "printed": "arial.ttf",
+  "handwriting": "Inkfree.ttf"
+ },
+ "handwriting_source": "fhswf/german_handwriting (AFL-3.0) for source=real regions",
+ "synthetic": true
+}

@@ -1,0 +1,327 @@
+{
+ "id": "forms_hw_de_11",
+ "profile": "forms_hw",
+ "lang": "de",
+ "n_pages": 2,
+ "dpi": 200,
+ "degradation": "scan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Weber Malerei GmbH\nGartenweg 60, 5548 Bern\nTel. 058 183 69 43\nUnternehmerformular\n(bitte vollständig ausfüllen)\nAlleinunternehmung\nArbeitsgemeinschaft (ARGE)\nAngabe Eintrag\nFirmenname: Plattenbeläge Zürcher AG\nGeschäftsdomizil: 4959 München\nTelefon: +41 52 202 73 66\nSachbearbeiter: Jürgen Bühler\nGründungsjahr: 2006\nBelegschaft: 21 Personen\ndavon Lehrlinge: 0\nReferenzobjekte (Objekt, Bauherr, Jahr)\nDie Wespe summt um den Apfelbaum.\n- Komfortable Verwendung\nOrt, Datum:\nSt. Gallen, 08.12.2023",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Weber Malerei GmbH"
+    },
+    {
+     "kind": "printed",
+     "text": "Gartenweg 60, 5548 Bern"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 058 183 69 43"
+    },
+    {
+     "kind": "printed",
+     "text": "Unternehmerformular"
+    },
+    {
+     "kind": "printed",
+     "text": "(bitte vollständig ausfüllen)"
+    },
+    {
+     "kind": "printed",
+     "text": "Alleinunternehmung"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Alleinunternehmung",
+     "checked": true
+    },
+    {
+     "kind": "printed",
+     "text": "Arbeitsgemeinschaft (ARGE)"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Arbeitsgemeinschaft (ARGE)",
+     "checked": false
+    },
+    {
+     "kind": "handwritten",
+     "text": "Plattenbeläge Zürcher AG",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "4959 München",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "+41 52 202 73 66",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Jürgen Bühler",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "2006",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "21 Personen",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "0",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Angabe",
+       "Eintrag"
+      ],
+      [
+       "Firmenname:",
+       "Plattenbeläge Zürcher AG"
+      ],
+      [
+       "Geschäftsdomizil:",
+       "4959 München"
+      ],
+      [
+       "Telefon:",
+       "+41 52 202 73 66"
+      ],
+      [
+       "Sachbearbeiter:",
+       "Jürgen Bühler"
+      ],
+      [
+       "Gründungsjahr:",
+       "2006"
+      ],
+      [
+       "Belegschaft:",
+       "21 Personen"
+      ],
+      [
+       "davon Lehrlinge:",
+       "0"
+      ]
+     ],
+     "text": "Angabe Eintrag\nFirmenname: Plattenbeläge Zürcher AG\nGeschäftsdomizil: 4959 München\nTelefon: +41 52 202 73 66\nSachbearbeiter: Jürgen Bühler\nGründungsjahr: 2006\nBelegschaft: 21 Personen\ndavon Lehrlinge: 0"
+    },
+    {
+     "kind": "printed",
+     "text": "Referenzobjekte (Objekt, Bauherr, Jahr)"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Die Wespe summt um den Apfelbaum.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Komfortable Verwendung",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Ort, Datum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "St. Gallen, 08.12.2023",
+     "source": "font"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    }
+   ],
+   "blank": false,
+   "template": "unternehmer"
+  },
+  {
+   "page": 2,
+   "text": "Zürcher Gartenbau\nMühlegasse 44, 5997 Bern\nTel. 045 308 78 82\nSchadenmeldung\nName:\nJürgen Gräub\nAdresse:\nBahnhofstrasse 36, 3534 Luzern\nSchadendatum:\n13.01.2026\nArt des Schadens:\nWasser\nFeuer\nGlasbruch\nDiebstahl\nElementar\nSchilderung des Hergangs\nin abhängiger Tabelle aus\nAuch für die Politik haben die Milieutheorien einen Nutzen.\n- Beschreibung: Suchen einer Anfangsposition\n- Mischung aus guter Anpassung an die Umwelt und Beliebtheit\nAngabe der neuen Werte\nGeschätzter Schaden in CHF:\n82'422.12\nUnterschrift:\nEINGEGANGEN 10.02.2024",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Zürcher Gartenbau"
+    },
+    {
+     "kind": "printed",
+     "text": "Mühlegasse 44, 5997 Bern"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 045 308 78 82"
+    },
+    {
+     "kind": "printed",
+     "text": "Schadenmeldung"
+    },
+    {
+     "kind": "printed",
+     "text": "Name:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Jürgen Gräub",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Adresse:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Bahnhofstrasse 36, 3534 Luzern",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Schadendatum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "13.01.2026",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Art des Schadens:"
+    },
+    {
+     "kind": "printed",
+     "text": "Wasser"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Wasser",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Feuer"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Feuer",
+     "checked": true
+    },
+    {
+     "kind": "printed",
+     "text": "Glasbruch"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Glasbruch",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Diebstahl"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Diebstahl",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Elementar"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Elementar",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Schilderung des Hergangs"
+    },
+    {
+     "kind": "handwritten",
+     "text": "in abhängiger Tabelle aus",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Auch für die Politik haben die Milieutheorien einen Nutzen.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Beschreibung: Suchen einer Anfangsposition",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Mischung aus guter Anpassung an die Umwelt und Beliebtheit",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Angabe der neuen Werte",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Geschätzter Schaden in CHF:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "82'422.12",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Unterschrift:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    },
+    {
+     "kind": "printed",
+     "text": "EINGEGANGEN 10.02.2024",
+     "stamp": true
+    }
+   ],
+   "blank": false,
+   "template": "schaden"
+  }
+ ],
+ "fonts": {
+  "printed": "arial.ttf",
+  "handwriting": "Inkfree.ttf"
+ },
+ "handwriting_source": "fhswf/german_handwriting (AFL-3.0) for source=real regions",
+ "synthetic": true
+}

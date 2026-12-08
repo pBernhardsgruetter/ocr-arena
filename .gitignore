@@ -7,3 +7,6 @@ __pycache__/
 corpus/Swiss Sonnensegel AG.*
 results/outputs/*/Swiss Sonnensegel AG.json
 tools/build_swiss_truth.py
+
+# downloaded datasets (handwriting shards)
+.cache/

@@ -1,0 +1,303 @@
+{
+ "id": "forms_hw_de_01",
+ "profile": "forms_hw",
+ "lang": "de",
+ "n_pages": 2,
+ "dpi": 200,
+ "degradation": "scan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Hässig Sanitär AG\nBahnhofstrasse 94, 5909 Zürich\nTel. 050 547 76 34\nProtokoll Baustellenbegehung\nProjekt: Sanierung Mühlegasse 39, Basel\nDatum: 14.06.2025   Teilnehmer: Jürgen Schärer, Ursula Weber, Brigitte Müller\nTraktandum 1: Sicherheit\nder Policies von einer Phase in die nächste\nStudenten nehmen an Forschungsprojekten teil.\nAufgaben des Aufsichtsrat\nDarstellung von Implementationen\nTraktandum 2: Kosten\nStudenten arbeiten hart für ihre Ziele.\nAggregation (Spezialfall einer Assoziation):\n- Interessensgruppen sind Organisationen\nAssembly ist eine Low-Level-Sprache.\nPendenzen\nWer Was Bis\nGräub Die Biene summt um die Blumen. 16.01.2023\nSchärer besitzt einen bestimmten Zustand 02.10.2023\nFröhlich Programmierwettbewerbe fördern Talente. 25.12.2026\nNächste Begehung / Notizen\n(CPU, GPU, TPU) verteilt werden\nAdaptive Optimierungsverfahren\n- Gemischte Methoden (Mixed Methods, MM)",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Hässig Sanitär AG"
+    },
+    {
+     "kind": "printed",
+     "text": "Bahnhofstrasse 94, 5909 Zürich"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 050 547 76 34"
+    },
+    {
+     "kind": "printed",
+     "text": "Protokoll Baustellenbegehung"
+    },
+    {
+     "kind": "printed",
+     "text": "Projekt: Sanierung Mühlegasse 39, Basel"
+    },
+    {
+     "kind": "printed",
+     "text": "Datum: 14.06.2025   Teilnehmer: Jürgen Schärer, Ursula Weber, Brigitte Müller"
+    },
+    {
+     "kind": "printed",
+     "text": "Traktandum 1: Sicherheit"
+    },
+    {
+     "kind": "handwritten",
+     "text": "der Policies von einer Phase in die nächste",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Studenten nehmen an Forschungsprojekten teil.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Aufgaben des Aufsichtsrat",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Darstellung von Implementationen",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Traktandum 2: Kosten"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Studenten arbeiten hart für ihre Ziele.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Aggregation (Spezialfall einer Assoziation):",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Interessensgruppen sind Organisationen",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Assembly ist eine Low-Level-Sprache.",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Pendenzen"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Gräub",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Die Biene summt um die Blumen.",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "16.01.2023",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Schärer",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "besitzt einen bestimmten Zustand",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "02.10.2023",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Fröhlich",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Programmierwettbewerbe fördern Talente.",
+     "source": "real",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "25.12.2026",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Wer",
+       "Was",
+       "Bis"
+      ],
+      [
+       "Gräub",
+       "Die Biene summt um die Blumen.",
+       "16.01.2023"
+      ],
+      [
+       "Schärer",
+       "besitzt einen bestimmten Zustand",
+       "02.10.2023"
+      ],
+      [
+       "Fröhlich",
+       "Programmierwettbewerbe fördern Talente.",
+       "25.12.2026"
+      ]
+     ],
+     "text": "Wer Was Bis\nGräub Die Biene summt um die Blumen. 16.01.2023\nSchärer besitzt einen bestimmten Zustand 02.10.2023\nFröhlich Programmierwettbewerbe fördern Talente. 25.12.2026"
+    },
+    {
+     "kind": "printed",
+     "text": "Nächste Begehung / Notizen"
+    },
+    {
+     "kind": "handwritten",
+     "text": "(CPU, GPU, TPU) verteilt werden",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Adaptive Optimierungsverfahren",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Gemischte Methoden (Mixed Methods, MM)",
+     "source": "real"
+    }
+   ],
+   "blank": false,
+   "template": "protokoll"
+  },
+  {
+   "page": 2,
+   "text": "Weber Malerei GmbH\nBahnhofstrasse 92, 4597 Zürich\nTel. 046 444 12 52\nRechnung RE-2025-173715\nRüdiger Bühler, Kirchgasse 95, 9246 Köln\nPos Bezeichnung Menge Betrag\n1 Beratung 104 25'404.67\n2 Montage 47 41'500.19\n3 Reinigung 79 6'578.18\n4 Montage 87 41'408.06\n5 Büromaterial 93 42'332.00\n6 Beratung 59 2'836.76\nZahlbar innert 30 Tagen auf CH70 1254 7208 4736 7429 603\nEin Wunsch erhellt.\n- Repräsentationshürde\nVisum:\nUB\nBEZAHLT 04.08.2026",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Weber Malerei GmbH"
+    },
+    {
+     "kind": "printed",
+     "text": "Bahnhofstrasse 92, 4597 Zürich"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 046 444 12 52"
+    },
+    {
+     "kind": "printed",
+     "text": "Rechnung RE-2025-173715"
+    },
+    {
+     "kind": "printed",
+     "text": "Rüdiger Bühler, Kirchgasse 95, 9246 Köln"
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Pos",
+       "Bezeichnung",
+       "Menge",
+       "Betrag"
+      ],
+      [
+       "1",
+       "Beratung",
+       "104",
+       "25'404.67"
+      ],
+      [
+       "2",
+       "Montage",
+       "47",
+       "41'500.19"
+      ],
+      [
+       "3",
+       "Reinigung",
+       "79",
+       "6'578.18"
+      ],
+      [
+       "4",
+       "Montage",
+       "87",
+       "41'408.06"
+      ],
+      [
+       "5",
+       "Büromaterial",
+       "93",
+       "42'332.00"
+      ],
+      [
+       "6",
+       "Beratung",
+       "59",
+       "2'836.76"
+      ]
+     ],
+     "text": "Pos Bezeichnung Menge Betrag\n1 Beratung 104 25'404.67\n2 Montage 47 41'500.19\n3 Reinigung 79 6'578.18\n4 Montage 87 41'408.06\n5 Büromaterial 93 42'332.00\n6 Beratung 59 2'836.76"
+    },
+    {
+     "kind": "printed",
+     "text": "Zahlbar innert 30 Tagen auf CH70 1254 7208 4736 7429 603"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Ein Wunsch erhellt.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Repräsentationshürde",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Visum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "UB",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "BEZAHLT 04.08.2026",
+     "stamp": true
+    }
+   ],
+   "blank": false,
+   "template": "rechnung"
+  }
+ ],
+ "fonts": {
+  "printed": "arial.ttf",
+  "handwriting": "Inkfree.ttf"
+ },
+ "handwriting_source": "fhswf/german_handwriting (AFL-3.0) for source=real regions",
+ "synthetic": true
+}

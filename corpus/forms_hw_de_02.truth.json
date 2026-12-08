@@ -1,0 +1,327 @@
+{
+ "id": "forms_hw_de_02",
+ "profile": "forms_hw",
+ "lang": "de",
+ "n_pages": 2,
+ "dpi": 200,
+ "degradation": "scan",
+ "pages": [
+  {
+   "page": 1,
+   "text": "Küng Bau GmbH\nKirchgasse 94, 7466 Winterthur\nTel. 056 730 88 94\nSchadenmeldung\nName:\nLukas Küng\nAdresse:\nSchulhausstrasse 11, 3154 Köln\nSchadendatum:\n27.06.2025\nArt des Schadens:\nWasser\nFeuer\nGlasbruch\nDiebstahl\nElementar\nSchilderung des Hergangs\n1. Konfiguration\nStudenten arbeiten hart für ihre Ziele.\n- Überrepräsentation leicht erreichbarer Personen\nAusgangssituation, Aktion(en) und erwartetes Ergebnis\nGeschätzter Schaden in CHF:\n54'335.35\nUnterschrift:\nEINGEGANGEN 14.03.2026",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Küng Bau GmbH"
+    },
+    {
+     "kind": "printed",
+     "text": "Kirchgasse 94, 7466 Winterthur"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 056 730 88 94"
+    },
+    {
+     "kind": "printed",
+     "text": "Schadenmeldung"
+    },
+    {
+     "kind": "printed",
+     "text": "Name:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Lukas Küng",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Adresse:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Schulhausstrasse 11, 3154 Köln",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Schadendatum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "27.06.2025",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Art des Schadens:"
+    },
+    {
+     "kind": "printed",
+     "text": "Wasser"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Wasser",
+     "checked": true
+    },
+    {
+     "kind": "printed",
+     "text": "Feuer"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Feuer",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Glasbruch"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Glasbruch",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Diebstahl"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Diebstahl",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Elementar"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Elementar",
+     "checked": false
+    },
+    {
+     "kind": "printed",
+     "text": "Schilderung des Hergangs"
+    },
+    {
+     "kind": "handwritten",
+     "text": "1. Konfiguration",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Studenten arbeiten hart für ihre Ziele.",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Überrepräsentation leicht erreichbarer Personen",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Ausgangssituation, Aktion(en) und erwartetes Ergebnis",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Geschätzter Schaden in CHF:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "54'335.35",
+     "source": "font"
+    },
+    {
+     "kind": "printed",
+     "text": "Unterschrift:"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    },
+    {
+     "kind": "printed",
+     "text": "EINGEGANGEN 14.03.2026",
+     "stamp": true
+    }
+   ],
+   "blank": false,
+   "template": "schaden"
+  },
+  {
+   "page": 2,
+   "text": "Gräub Elektro AG\nSchulhausstrasse 14, 6279 St. Gallen\nTel. 058 711 82 22\nUnternehmerformular\n(bitte vollständig ausfüllen)\nAlleinunternehmung\nArbeitsgemeinschaft (ARGE)\nAngabe Eintrag\nFirmenname: Holzbau Fröhlich AG\nGeschäftsdomizil: 3658 St. Gallen\nTelefon: +41 42 500 54 47\nSachbearbeiter: Mara Küng\nGründungsjahr: 2020\nBelegschaft: 15 Personen\ndavon Lehrlinge: 0\nReferenzobjekte (Objekt, Bauherr, Jahr)\n- Funktion guter Forschungsfragen\nSequenzdiagramm\nDas Auto fährt auf der Autobahn.\nOrt, Datum:\nZürich, 20.10.2023",
+   "regions": [
+    {
+     "kind": "printed",
+     "text": "Gräub Elektro AG"
+    },
+    {
+     "kind": "printed",
+     "text": "Schulhausstrasse 14, 6279 St. Gallen"
+    },
+    {
+     "kind": "printed",
+     "text": "Tel. 058 711 82 22"
+    },
+    {
+     "kind": "printed",
+     "text": "Unternehmerformular"
+    },
+    {
+     "kind": "printed",
+     "text": "(bitte vollständig ausfüllen)"
+    },
+    {
+     "kind": "printed",
+     "text": "Alleinunternehmung"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Alleinunternehmung",
+     "checked": true
+    },
+    {
+     "kind": "printed",
+     "text": "Arbeitsgemeinschaft (ARGE)"
+    },
+    {
+     "kind": "checkbox",
+     "text": "",
+     "label": "Arbeitsgemeinschaft (ARGE)",
+     "checked": false
+    },
+    {
+     "kind": "handwritten",
+     "text": "Holzbau Fröhlich AG",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "3658 St. Gallen",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "+41 42 500 54 47",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "Mara Küng",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "2020",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "15 Personen",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "handwritten",
+     "text": "0",
+     "source": "font",
+     "in_table": true
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "Angabe",
+       "Eintrag"
+      ],
+      [
+       "Firmenname:",
+       "Holzbau Fröhlich AG"
+      ],
+      [
+       "Geschäftsdomizil:",
+       "3658 St. Gallen"
+      ],
+      [
+       "Telefon:",
+       "+41 42 500 54 47"
+      ],
+      [
+       "Sachbearbeiter:",
+       "Mara Küng"
+      ],
+      [
+       "Gründungsjahr:",
+       "2020"
+      ],
+      [
+       "Belegschaft:",
+       "15 Personen"
+      ],
+      [
+       "davon Lehrlinge:",
+       "0"
+      ]
+     ],
+     "text": "Angabe Eintrag\nFirmenname: Holzbau Fröhlich AG\nGeschäftsdomizil: 3658 St. Gallen\nTelefon: +41 42 500 54 47\nSachbearbeiter: Mara Küng\nGründungsjahr: 2020\nBelegschaft: 15 Personen\ndavon Lehrlinge: 0"
+    },
+    {
+     "kind": "printed",
+     "text": "Referenzobjekte (Objekt, Bauherr, Jahr)"
+    },
+    {
+     "kind": "handwritten",
+     "text": "- Funktion guter Forschungsfragen",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Sequenzdiagramm",
+     "source": "real"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Das Auto fährt auf der Autobahn.",
+     "source": "real"
+    },
+    {
+     "kind": "printed",
+     "text": "Ort, Datum:"
+    },
+    {
+     "kind": "handwritten",
+     "text": "Zürich, 20.10.2023",
+     "source": "font"
+    },
+    {
+     "kind": "image",
+     "text": ""
+    }
+   ],
+   "blank": false,
+   "template": "unternehmer"
+  }
+ ],
+ "fonts": {
+  "printed": "arial.ttf",
+  "handwriting": "Inkfree.ttf"
+ },
+ "handwriting_source": "fhswf/german_handwriting (AFL-3.0) for source=real regions",
+ "synthetic": true
+}
