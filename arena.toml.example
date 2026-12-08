@@ -65,3 +65,16 @@ concurrency = 4
 # max_tokens = 3000
 # concurrency = 2
 # notes = "1B VLM, Apache-2.0. Official pipeline runs layout detection first; this sends whole pages with the OCR: prompt, so treat as a lower bound."
+
+# --- Granite-Docling-v2-2B (2.2B, Apache-2.0), DocLang -> Markdown via docling-core. ---
+#   The model id MUST be ibm-granite/granite-docling-v2-2b (v2 2B, NOT the 258M v1 or the 500M sibling);
+#   the engine refuses to run if the endpoint does not serve exactly that id.
+#   Needs ~6 GB VRAM in bf16 (does not fit a 4 GB card) and vLLM nightly + transformers==5.23.0:
+#   vllm serve ibm-granite/granite-docling-v2-2b --model-impl transformers --max-model-len 32768 \
+#     --max-num-batched-tokens 16384 --limit-mm-per-prompt '{"image": 1}' --port 8080
+# [engines.granite_docling_v2_2b]
+# type = "granite_docling_v2"
+# base_url = "http://localhost:8080/v1"
+# model = "ibm-granite/granite-docling-v2-2b"
+# dpi = 144
+# concurrency = 2

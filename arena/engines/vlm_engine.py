@@ -80,3 +80,57 @@ class KDLFrontier(OpenAICompatVLM):
         p["chat_template_kwargs"] = {"enable_thinking": False}
         p["skip_special_tokens"] = False
         return p
+
+
+class GraniteDoclingV2(OpenAICompatVLM):
+    """ibm-granite/granite-docling-v2-2b (2.2B, Apache-2.0) served by vLLM. The model emits DocLang
+    (not Markdown), so the page output is converted with docling-core's DocLang deserializer; if that
+    fails for a page the tags are stripped instead. Full-page `<doclang>` prompt, greedy decoding.
+    The served model id is verified against the endpoint so the 258M v1 model cannot be benchmarked by mistake."""
+
+    REQUIRED_ID = "granite-docling-v2-2b"
+
+    def __init__(self, name, cfg):
+        cfg = {"label": "Granite-Docling-v2-2B (full-page, vLLM)", "prompt": "<doclang>", "max_tokens": 8192,
+               "notes": "IBM Granite Docling V2 2B (ibm-granite/granite-docling-v2-2b), Apache-2.0. "
+                        "DocLang output converted to Markdown via docling-core.", **cfg}
+        super().__init__(name, cfg)
+
+    def available(self):
+        ok, why = super().available()
+        if not ok:
+            return ok, why
+        if self.REQUIRED_ID not in self.cfg["model"].lower():
+            return False, f"model must be ibm-granite/{self.REQUIRED_ID}, got {self.cfg['model']!r}"
+        try:
+            r = httpx.get(self.cfg["base_url"].rstrip("/") + "/models", headers=self._headers(), timeout=10)
+            r.raise_for_status()
+            ids = [m.get("id", "") for m in r.json().get("data", [])]
+        except Exception as e:
+            return False, f"cannot reach endpoint to verify the served model: {e}"
+        if self.cfg["model"] not in ids:
+            return False, f"endpoint does not serve {self.cfg['model']!r} (serves {ids})"
+        try:
+            import docling_core  # noqa: F401
+        except ImportError:
+            return False, "docling-core not installed (pip install docling-core)"
+        return True, "ok"
+
+    def _payload(self, b64):
+        p = super()._payload(b64)
+        p["skip_special_tokens"] = False  # DocLang tags / location tokens are special tokens
+        return p
+
+    @staticmethod
+    def to_markdown(doclang: str) -> str:
+        import re
+        doclang = doclang.removesuffix("<|end_of_text|>").strip()
+        try:
+            from docling_core.transforms.deserializer.doclang import DocLangDocDeserializer
+            return DocLangDocDeserializer().deserialize_str(doclang).export_to_markdown()
+        except Exception:
+            return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", doclang)).strip()
+
+    def _page(self, png):
+        text, usage = super()._page(png)
+        return self.to_markdown(text), usage

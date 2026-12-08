@@ -2,3 +2,8 @@
 arena.toml
 __pycache__/
 .pytest_cache/
+
+# real customer document (sensitive)
+corpus/Swiss Sonnensegel AG.*
+results/outputs/*/Swiss Sonnensegel AG.json
+tools/build_swiss_truth.py

@@ -1,11 +1,12 @@
 from .base import Engine
 from .liteparse_engine import LiteParseEngine
 from .tesseract_engine import TesseractCLI
-from .vlm_engine import OpenAICompatVLM, KDLFrontier
+from .vlm_engine import OpenAICompatVLM, KDLFrontier, GraniteDoclingV2
 from .unlimited_ocr_engine import UnlimitedOCR
 from .controls import Oracle, Hallucinator
 
-TYPES = {"openai_vlm": OpenAICompatVLM, "kdl_vllm": KDLFrontier, "unlimited_ocr": UnlimitedOCR}
+TYPES = {"openai_vlm": OpenAICompatVLM, "kdl_vllm": KDLFrontier, "unlimited_ocr": UnlimitedOCR,
+         "granite_docling_v2": GraniteDoclingV2}
 
 
 def build(cfg: dict) -> dict[str, Engine]:
@@ -34,6 +35,8 @@ def build(cfg: dict) -> dict[str, Engine]:
         engines.append(KDLFrontier("kdl_frontier_nano", {}))
     if "unlimited_ocr" not in names:
         engines.append(UnlimitedOCR("unlimited_ocr", {}))
+    if "granite_docling_v2_2b" not in names:
+        engines.append(GraniteDoclingV2("granite_docling_v2_2b", {}))
     if "vlm_generic" not in names:
         engines.append(OpenAICompatVLM("vlm_generic", {"label": "Vision LLM (OpenAI-compatible)"}))
     return {e.name: e for e in engines}

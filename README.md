@@ -22,6 +22,7 @@ uv venv --python 3.12 .venv && uv pip install -e .   # once
 | `liteparse_easyocr` / `_paddle` | start servers from `liteparse/ocr/` | skipped until running |
 | `kdl_frontier_nano` | GPU box running vLLM, see `arena.toml.example` | skipped until configured |
 | `vlm_generic` | any OpenAI-compatible vision endpoint | skipped until configured |
+| `granite_docling_v2_2b` | vLLM serving `ibm-granite/granite-docling-v2-2b` (~6 GB VRAM), see `arena.toml.example`; id is verified, v1/500M rejected | skipped until configured |
 | `control_oracle`, `control_hallucinator` | – | always run: they validate the metrics |
 
 Add an engine: subclass `arena.engines.base.Engine` (`available()`, `run(pdf, n_pages) -> EngineResult`),
