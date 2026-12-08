@@ -48,7 +48,7 @@ Schadenmeldung, Lieferschein, Rechnung, Unternehmerformular) with **real handwri
 fields, cut out of photos from [fhswf/german_handwriting](https://huggingface.co/datasets/fhswf/german_handwriting)
 (AFL-3.0, see `corpus/LICENSE-handwriting.md`). Short fields (names, dates, amounts) still use font
 handwriting; each handwritten truth region says `"source": "real"` or `"font"`. Rebuild with
-`python tools/build_synth_forms.py` (downloads ~1.1 GB into `.cache/hw` on first run). KDL is AGPL-3.0; its adapter sends whole pages (the model card describes a
+`python tools/build_synth_forms.py` (downloads ~1.1 GB into `.cache/hw` on first run). Results for PaddleOCR-VL and LightOnOCR-3: `docs/forms-hw-eval.md` (run with `tools/ocr_forms.py`, score with `tools/score_forms.py`). KDL is AGPL-3.0; its adapter sends whole pages (the model card describes a
 layout-crop pipeline), so treat its score as a lower bound.
 
 Layout: `arena/docgen` (corpus) · `arena/engines` · `arena/metrics` · `arena/runner.py` (isolated process per engine×doc)
